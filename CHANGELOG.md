@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.1](https://github.com/jejjohnson/research_template/compare/my-research-project-v0.2.0...my-research-project-v0.2.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **docs:** lock a mystmd that the book theme supports ([#27](https://github.com/jejjohnson/research_template/issues/27)) ([ffe23c8](https://github.com/jejjohnson/research_template/commit/ffe23c8e77906eb74250a826873dddf3da5f47f7))
+
+
+### Documentation
+
+* **agents:** every reviewer reads one set of review guidelines in AGENTS.md ([#22](https://github.com/jejjohnson/research_template/issues/22)) ([40a50cf](https://github.com/jejjohnson/research_template/commit/40a50cf95259f39d97d285be538d391e7e1af23a))
+* **github:** issue and PR templates follow pypackage_template ([#23](https://github.com/jejjohnson/research_template/issues/23)) ([25f7fe1](https://github.com/jejjohnson/research_template/commit/25f7fe1fdbf1e495963e82717d657a25027c4e07))
+
 ## [0.2.0](https://github.com/jejjohnson/research_template/compare/my-research-project-v0.1.2...my-research-project-v0.2.0) (2026-11-04)
 
 
