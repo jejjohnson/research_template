@@ -102,7 +102,7 @@ pixi run evaluate
 # Activate specific environment
 pixi run -e jupyterlab lab
 pixi run -e marimo marimo-edit
-pixi run -e docs docs-build
+pixi run docs
 ```
 
 ## Configuration Management
@@ -174,7 +174,7 @@ Documentation is built with [MyST-MD](https://mystmd.org) using the book theme.
 pixi run -e docs docs-serve
 
 # Build static HTML
-pixi run -e docs docs-build
+pixi run docs
 ```
 
 Docs are automatically deployed to GitHub Pages on every push to `main`.
