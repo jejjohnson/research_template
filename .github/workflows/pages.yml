@@ -27,7 +27,7 @@ jobs:
           environments: docs
           cache: true
       - name: Build docs
-        run: pixi run -e docs docs-build
+        run: pixi run docs
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
