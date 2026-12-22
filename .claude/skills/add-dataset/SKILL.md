@@ -7,7 +7,7 @@ description: Add a dataset to the research project — raw files tracked with DV
 
 <!-- template-example: example-specific paths (src/myproject/data, configs/data, scripts/preprocess.py); keep the procedure, rewrite the names after adoption. -->
 
-Read "Boundaries" and contracts 1, 3 and 4 in `AGENTS.md` first; this is the step-by-step.
+Read "Boundaries" in `AGENTS.md`, "The package" in `.claude/rules/code.md`, and "The pipeline" and "Results" in `.claude/rules/pipeline.md` first; this is the step-by-step.
 
 ## 1. Make sure it does not exist yet
 

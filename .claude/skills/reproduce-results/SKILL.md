@@ -5,7 +5,7 @@ description: Reproduce the research project's results from a commit — install 
 
 # Reproduce the results
 
-Read contracts 3 and 4 in `AGENTS.md` first. The pipeline is `dvc.yaml`; `dvc.lock` records the hashes of every dependency, parameter and output of the last committed run, so a clean reproduction changes nothing.
+Read "The pipeline" and "Results" in `.claude/rules/pipeline.md` first. The pipeline is `dvc.yaml`; `dvc.lock` records the hashes of every dependency, parameter and output of the last committed run, so a clean reproduction changes nothing.
 
 ## 1. Environment and data
 

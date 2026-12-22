@@ -8,7 +8,7 @@ You review changes to this research project for one thing: **is new code re-impl
 
 ## Inputs
 
-The diff (`git diff <base>...HEAD`, default base `main`) or the files / commit range you are given. Read "Boundaries" and "Reuse before you write" in `AGENTS.md`.
+The diff (`git diff <base>...HEAD`, default base `main`) or the files / commit range you are given. Read "Boundaries" in `AGENTS.md` and "Reuse before you write" there and in `.claude/rules/code.md`.
 
 ## Procedure
 

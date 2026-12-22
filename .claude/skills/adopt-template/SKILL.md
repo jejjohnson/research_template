@@ -64,12 +64,12 @@ The example package, configs, stages and notebooks are placeholders:
   grep -rnE '(<!--|#) template-example:' --exclude-dir={.git,.venv,.pixi} .
   ```
 
-  Each marks a passage about the example (`AGENTS.md`: the project map, the reuse table, the test table, the project's own review guidelines; `CODE_REVIEW.md`: the examples; `scripts/capabilities.py`: `PACKAGE`; the building skills). Rewrite each from your code, then delete the marker (after editing "Review guidelines", run `pixi run review-guidelines` to refresh Copilot's copy); when the grep prints nothing, also delete the "Template note" at the top of `AGENTS.md` and the template bullet in `CLAUDE.md` and `.github/copilot-instructions.md`.
+  Each marks a passage about the example (`AGENTS.md`: the project map, the project's own review guidelines; `.claude/rules/code.md`: the reuse table; `.claude/rules/tests.md`: the test table; `CODE_REVIEW.md`: the examples; `scripts/capabilities.py`: `PACKAGE`; the building skills). Rewrite each from your code, then delete the marker (after editing "Review guidelines", run `pixi run review-guidelines` to refresh Copilot's copy); when the grep prints nothing, also delete the "Template note" at the top of `AGENTS.md` and the template bullet in `CLAUDE.md` and `.github/copilot-instructions.md`.
 - Rewrite the building skills in `.claude/skills/` (`add-experiment`, `add-dataset`, `add-model`, `add-notebook`, `reproduce-results`, `write-up-results`) for your project's extension points: real files, config groups, stages and test files. Add a skill for each new kind of thing people will add; delete the ones that do not apply.
-- Rename `.claude/skills/myproject-review/` to `<your-project>-review/` (and its `name:`), and update the names in the "Recipes" table of `AGENTS.md` and in `CLAUDE.md`.
+- Rename `.claude/skills/myproject-review/` to `<your-project>-review/` (and its `name:`), and update its name wherever `git grep -n myproject-review` still finds it (`CLAUDE.md`, `.github/`).
 - Point the two subagents in `.claude/agents/` at your domain: add your package's shared helpers to `reuse-reviewer`, and your field's pitfalls (units, leakage patterns, evaluation protocol) to `reproducibility-reviewer`.
 - If you build on libraries from your own stack, list them in `UPSTREAM` in `scripts/capabilities.py`.
-- The house style ("House style" and "Personal skills" in `AGENTS.md`) is a permanent rule, not a template example: keep it. If the project uses JAX, the JAX rules of `python-style` now apply in full.
+- The house style (`.claude/rules/code.md` and `docs.md`) is a permanent rule, not a template example: keep it. If the project uses JAX, the JAX rules of `python-style` now apply in full.
 - Delete this skill once the project is adopted.
 
 ## 5. Regenerate and verify

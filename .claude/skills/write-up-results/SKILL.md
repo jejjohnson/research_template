@@ -5,7 +5,7 @@ description: Write up the research project's methods and results in the MyST doc
 
 # Write up the results
 
-Read contract 6, "House style" and "Documentation" in `AGENTS.md` first. When the maintainer's personal skills are installed, write the prose with `eman-prose-tech` (academic register for methods and results, notes register for `docs/notes/` background), the maths with `eman-style-math`, and a derivation with `derivation` and its `derivation-myst` target. The site is MyST Markdown built by `mystmd` from `myst.yml` at the repo root; `pages.yml` deploys `_build/html` on every push to `main`.
+Read `.claude/rules/docs.md` first. When the maintainer's personal skills are installed, write the prose with `eman-prose-tech` (academic register for methods and results, notes register for `docs/notes/` background), the maths with `eman-style-math`, and a derivation with `derivation` and its `derivation-myst` target. The site is MyST Markdown built by `mystmd` from `myst.yml` at the repo root; `pages.yml` deploys `_build/html` on every push to `main`.
 
 ## 1. Where it goes
 
