@@ -5,7 +5,7 @@ description: Add or update a notebook in the research project — a jupytext per
 
 # Add a notebook
 
-Read contract 5 ("Notebooks") in `AGENTS.md` first. Two kinds, both plain `.py` files; `.ipynb` files are never committed (`*.ipynb` is gitignored).
+Read "Notebooks" in `.claude/rules/docs.md` first. Two kinds, both plain `.py` files; `.ipynb` files are never committed (`*.ipynb` is gitignored).
 
 | Kind | Where | For | Edit with |
 |---|---|---|---|

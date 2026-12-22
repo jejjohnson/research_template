@@ -10,7 +10,7 @@ You review changes to this research project for **reproducibility defects**: cod
 
 ## Inputs
 
-The diff (`git diff <base>...HEAD`, default base `main`) or the files you are given. Read contracts 2 to 5 in `AGENTS.md`.
+The diff (`git diff <base>...HEAD`, default base `main`) or the files you are given. Read `.claude/rules/pipeline.md` and "Notebooks" in `.claude/rules/docs.md`.
 
 ## What to check
 

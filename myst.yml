@@ -7,7 +7,7 @@ project:
   bibliography:
     - references.bib
   # Maths macros from the eman-style-math standard ("Maths notation" in
-  # AGENTS.md). Regenerate with its scripts/emit_macros.py myst.
+  # .claude/rules/docs.md). Regenerate with its scripts/emit_macros.py myst.
   math:
     '\vect': '\mathbf{#1}'
     '\mat': '\mathbf{#1}'

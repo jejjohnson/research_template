@@ -7,7 +7,7 @@ description: Add a model to the research project — a class in the package's mo
 
 <!-- template-example: example-specific paths (src/myproject/models, configs/model, scripts/train.py, scripts/train_zen.py); keep the procedure, rewrite the names after adoption. -->
 
-Read "Boundaries" and contracts 1 and 2 in `AGENTS.md` first; this is the step-by-step.
+Read "Boundaries" in `AGENTS.md`, "The package" in `.claude/rules/code.md` and "Configs" in `.claude/rules/pipeline.md` first; this is the step-by-step.
 
 ## 1. Make sure it does not exist yet
 

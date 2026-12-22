@@ -1,6 +1,6 @@
 # Code Review Agent Instructions
 
-Standing instructions for **all** agents performing code reviews on this repository. This is a research project: most defects worth finding are about **reproducibility** (a hard-coded hyperparameter that bypasses the configs, an unseeded draw, a DVC stage that does not declare what it reads, a metric written somewhere the pipeline does not look, statistics leaking from the test split into training) or about **where code lives** (a loader or a training loop re-implemented in a script or a notebook instead of reused from the package), not style. Read "Boundaries", "Reuse before you write" and "The contracts" in [`AGENTS.md`](AGENTS.md) first; this file is the checklist and the report format.
+Standing instructions for **all** agents performing code reviews on this repository. This is a research project: most defects worth finding are about **reproducibility** (a hard-coded hyperparameter that bypasses the configs, an unseeded draw, a DVC stage that does not declare what it reads, a metric written somewhere the pipeline does not look, statistics leaking from the test split into training) or about **where code lives** (a loader or a training loop re-implemented in a script or a notebook instead of reused from the package), not style. Read "Boundaries" and "Reuse before you write" in [`AGENTS.md`](AGENTS.md) and the files of [`.claude/rules/`](.claude/rules/) that its "Rules by path" table names for the changed paths first; this file is the checklist and the report format.
 
 ---
 
@@ -10,13 +10,13 @@ Use the following command to get the diff for review:
 
 ```bash
 BASE_BRANCH="$(git rev-parse --verify main >/dev/null 2>&1 && echo main || echo master)"
-git --no-pager diff --no-prefix --unified=100000 --minimal $(git merge-base --fork-point "$BASE_BRANCH")...HEAD
+git --no-pager diff --no-prefix --minimal $(git merge-base --fork-point "$BASE_BRANCH")...HEAD
 ```
 
 If that fails (e.g. detached HEAD, shallow clone), fall back to:
 
 ```bash
-git --no-pager diff --no-prefix --unified=100000 --minimal "$BASE_BRANCH"...HEAD
+git --no-pager diff --no-prefix --minimal "$BASE_BRANCH"...HEAD
 ```
 
 ### Reading the diff

@@ -7,7 +7,7 @@ description: Add an experiment to the research project — a named Hydra config 
 
 <!-- template-example: example-specific paths (configs/train.yaml, scripts/train.py, myproject); keep the procedure, rewrite the names after adoption. -->
 
-Read contracts 2 to 4 ("Configs", "The pipeline", "Results") in `AGENTS.md` first; this is the step-by-step.
+Read `.claude/rules/pipeline.md` first ("Configs", "The pipeline", "Results"); this is the step-by-step.
 
 ## 1. Make sure it does not exist yet
 

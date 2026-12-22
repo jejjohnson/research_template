@@ -25,8 +25,8 @@
 - 🖥️ **Cross-platform** support (Linux x86-64, macOS ARM64)
 - 📝 **[CITATION.cff](https://citation-file-format.github.io/)** for academic citations
 - 🔬 **Hydra multirun** sweeps for hyperparameter optimization
-- 🤖 **Agent-ready**: [`AGENTS.md`](AGENTS.md) holds the rules every coding agent follows (with the example-specific passages marked for rewriting), [`CODE_REVIEW.md`](CODE_REVIEW.md) the review checklist, [`docs/api/capabilities.md`](docs/api/capabilities.md) indexes every public name in the package (`pixi run capabilities`), and `.claude/` holds step-by-step skills (adopt the template, add an experiment / dataset / model / notebook, reproduce and write up results) and two read-only reviewers
-- ✍️ **House style**: the agent files follow the maintainer's personal skills in [jejagents](https://github.com/jejjohnson/jejagents) (`python-style`, `eman-style-math`, `code-sketch`, `eman-prose-tech`, `report`, `gh-issue`); "House style" and "Personal skills" in `AGENTS.md` carry their essentials, so an agent without them installed follows the same rules
+- 🤖 **Agent-ready**: [`AGENTS.md`](AGENTS.md) holds the rules every coding agent follows and stays short, `.claude/rules/` the rules for one kind of file each, loaded when an agent opens a matching file (example-specific passages are marked for rewriting), [`CODE_REVIEW.md`](CODE_REVIEW.md) the review checklist, [`docs/api/capabilities.md`](docs/api/capabilities.md) indexes every public name in the package (`pixi run capabilities`), and `.claude/` holds step-by-step skills (adopt the template, add an experiment / dataset / model / notebook, reproduce and write up results) and two read-only reviewers
+- ✍️ **House style**: the agent files follow the maintainer's personal skills in [jejagents](https://github.com/jejjohnson/jejagents) (`python-style`, `eman-style-math`, `code-sketch`, `eman-prose-tech`, `report`, `gh-issue`); `.claude/rules/` carries their essentials, so an agent without them installed follows the same rules
 
 ## Project Structure
 
